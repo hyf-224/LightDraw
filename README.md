@@ -28,14 +28,14 @@
 | UI 框架 | ArkUI（声明式） |
 | 模型 | Stage 模型 |
 | 数据存储 | Preferences（@kit.ArkData） |
-| 运行设备 | HarmonyOS 模拟器 / 真机（API 11 及以上） |
+| 运行设备 | HarmonyOS 模拟器  |
 
 ## 四、运行方式
 
 1. 在 DevEco Studio 中新建 Empty Ability（Stage，ArkTS）工程。
 2. 将 `entry/src/main/ets/` 下的 `model、utils、pages、components` 拷入工程同名目录。
 3. 用 `entry/src/main/resources/base/profile/main_pages.json` 覆盖工程同名文件。
-4. 连接模拟器或真机，点击 Run 运行。
+4. 连接模拟器，点击 Run 运行。
 
 ## 五、运行截图
 
